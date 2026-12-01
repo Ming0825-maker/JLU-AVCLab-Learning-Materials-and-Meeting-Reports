@@ -27,5 +27,6 @@
 | 基于 Wan 的微调以及世界模型推理实验 | • Wan 视频模型微调与金钱雨 LoRA<br>• 阿里云百炼平台：数据集上传与微调任务<br>• BWM：根据场景首帧和机器人动作序列预测后续视频<br>• GigaWorld：判断机器人 Policy 在真实环境中是否可能成功 | [飞书笔记](https://acn3t8qa5wm4.feishu.cn/wiki/SvsvwfbcciMRpckRmUackXS8nRb)<br>[B站视频](https://www.bilibili.com/video/BV11RJD6TEeq/?spm_id_from=333.1387.upload.video_card.click&vd_source=00d603d7ea836bdbba791b1c2d6976c6) |
 | 常用的大模型绘图和视频生成工具 | • Nano Banana 2.1、GPT Image 2 / 2.5 的生图与改图示例<br>• 多角色、多物体及角色与风格一致性；科研示意图生成效果对比<br>• Gemini、Google AI Studio 与 APIMart 的使用入口及 API 接入<br>• Vidu Q4、可灵 v4、Seedance 2.0 的参考图、首帧与提示词视频生成案例<br>• NotebookLM 的资料转视频，以及 Renoise 网页与 MCP 工作流 | [飞书笔记](https://acn3t8qa5wm4.feishu.cn/wiki/CrGfwcgGriiOFkkYsYjcvLjtnLb) |
 | InternVideo 系列工作 | • InternVideo：掩码重建与视频文本对比学习<br>• InternVideo2：多模态对齐与视频对话<br>• InternVideo2.5：长视频理解与细粒度感知<br>• InternVideo3：主动探索、工具调用与长上下文推理 | [PPT](https://github.com/Ming0825-maker/JLU-AVCLab-Learning-Materials-and-Meeting-Reports/blob/main/reports/InternVideo系列工作_陈一鸣_20261124.pptx) |
+| InternVideo-Next | • EPD 架构：分离视频编码、潜在预测与解码<br>• 两阶段预训练：语义对齐与像素重建，再预测缺失区域的潜在状态<br>• 动作识别、目标追踪与视频文本检索等任务评估 | [PPT](https://github.com/Ming0825-maker/JLU-AVCLab-Learning-Materials-and-Meeting-Reports/blob/main/reports/InternVideo-Next_陈一鸣_20261201.pptx) |
 
 💡 说明：PPT 源文件统一存放在 reports/ 目录；资源列中的链接可直接打开。
